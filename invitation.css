@@ -74,6 +74,7 @@ address { font-style: normal; margin-bottom: 1.5rem; }
   transform: translateY(var(--venue-shift, 0%));
 }
 .footer { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; padding-block: 1.8rem; }
+.footer-credit { flex-basis: 100%; text-align: right; color: var(--rust); font-size: .75rem; letter-spacing: .04em; }
 dialog { max-width: min(92vw, 64rem); max-height: 92vh; padding: 1rem; border: 0; background: var(--paper); color: var(--ink); }
 dialog::backdrop { background: #211811dd; }
 dialog img { width: auto; max-width: 100%; height: auto; max-height: 72vh; object-fit: contain; margin-inline: auto; }
