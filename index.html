@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="The wedding of Bride and Groom on June 18, 2027 in Vancouver.">
+  <title>Bride &amp; Groom | June 18, 2027</title>
+  <script src="invitation.js" defer></script>
+  <link rel="stylesheet" href="invitation.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar wrap">
+    <a class="monogram" href="#top" aria-label="Bride and Groom home">B &amp; G</a>
+    <nav aria-label="Invitation">
+      <a class="label" href="#story">The couple</a>
+      <a class="label" href="#wedding">Wedding</a>
+      <a class="label" href="#reception">Reception</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- Demo photos are in assets/. Replace each image file or update its src and matching gallery href. -->
+    <section class="hero-scene" aria-labelledby="couple">
+      <div class="hero-stage">
+        <div class="hero wrap">
+          <div class="hero-copy">
+            <h1 id="couple" tabindex="-1"><span>Bride <i>&amp;</i></span><span>Groom</span></h1>
+            <a href="#story-intro" class="hero-scroll label">Scroll to explore <span aria-hidden="true">↓</span></a>
+          </div>
+          <figure class="hero-photo">
+            <img src="assets/hero.webp" fetchpriority="high" alt="A couple in the mountains, shown as a demo photo">
+          </figure>
+        </div>
+        <div class="hero-prints" aria-hidden="true" hidden>
+          <figure class="hero-print"><img src="assets/hero-portugal.webp" alt=""></figure>
+          <figure class="hero-print"><img src="assets/gallery-2.webp" alt=""></figure>
+          <figure class="hero-print"><img src="assets/hero-thunderbay.webp" alt=""></figure>
+          <figure class="hero-print"><img src="assets/hero-shoes.webp" alt=""></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="couple-section wrap" id="story-intro" aria-labelledby="couple-title">
+      <div class="couple-heading" id="story" data-reveal>
+        <p class="label">Together with their families</p>
+        <h2 id="couple-title">We’re getting married</h2>
+        <p>We would be delighted to celebrate this day with you.</p>
+      </div>
+      <!-- Replace the demo photos, names, and family details with the couple's information. -->
+      <div class="couple-grid">
+        <article class="couple-card" data-reveal>
+          <figure class="couple-portrait"><img src="assets/story-1-2.webp" alt="Demo photo for the bride" loading="lazy"></figure>
+          <p class="label">The bride</p>
+          <h3>Bride</h3>
+          <p>Family details to be added</p>
+        </article>
+        <article class="couple-card" data-reveal>
+          <figure class="couple-portrait"><img src="assets/story-3-2.webp" alt="Demo photo for the groom" loading="lazy"></figure>
+          <p class="label">The groom</p>
+          <h3>Groom</h3>
+          <p>Family details to be added</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="date-band" aria-labelledby="date-title">
+      <div class="date-inner wrap">
+        <p class="label" data-reveal>Save the date</p>
+        <h2 id="date-title" data-reveal><time datetime="2027-06-18">June 18, 2027</time></h2>
+        <!-- Update the countdown timestamp together with the visible wedding date. -->
+        <div class="countdown" data-target="2027-06-18T00:00:00-07:00" hidden>
+          <span><strong data-unit="days">0</strong><small class="label">Days</small></span>
+          <span><strong data-unit="hours">00</strong><small class="label">Hours</small></span>
+          <span><strong data-unit="minutes">00</strong><small class="label">Minutes</small></span>
+          <span><strong data-unit="seconds">00</strong><small class="label">Seconds</small></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Update each venue address and directions URL together. -->
+    <section class="events-surface" id="events" aria-labelledby="events-title">
+      <div class="events wrap">
+        <h2 class="section-title" id="events-title" data-reveal>Where we’ll celebrate</h2>
+        <figure class="venue-image" data-reveal data-venue>
+          <img loading="lazy" src="assets/venue.webp" alt="Cecil Green Park House">
+        </figure>
+        <div class="events-grid">
+          <article class="event" id="wedding" data-reveal>
+            <p class="label">The garden</p>
+            <h3>Wedding</h3>
+            <address>Cecil Green Park House<br>6251 Cecil Green Park Road<br>Vancouver, British Columbia, Canada</address>
+            <a class="button label" href="https://www.google.com/maps/search/?api=1&amp;query=Cecil+Green+Park+House%2C+6251+Cecil+Green+Park+Road%2C+Vancouver" aria-label="Get directions to the wedding venue">Get directions ↗</a>
+          </article>
+          <article class="event" id="reception" data-reveal>
+            <p class="label">The terrace</p>
+            <h3>Reception</h3>
+            <address>Cecil Green Park House<br>6251 Cecil Green Park Road<br>Vancouver, British Columbia, Canada</address>
+            <a class="button label" href="https://www.google.com/maps/search/?api=1&amp;query=Cecil+Green+Park+House%2C+6251+Cecil+Green+Park+Road%2C+Vancouver" aria-label="Get directions to the reception venue">Get directions ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- Paste a shared Google Drive folder URL into data-upload-url when available. -->
+    <section class="album-section" id="album" aria-labelledby="album-title" data-upload-url="">
+      <div class="wrap album-content">
+        <p class="label">Moments together</p>
+        <h2 id="album-title">Our photo album</h2>
+        <p>We can’t wait to see the day through your eyes.</p>
+        <div class="album-gallery" aria-label="Wedding photo album">
+          <img src="assets/story-1-1.webp" alt="A moment from the demo photo collection" loading="lazy">
+          <img src="assets/story-2-2.webp" alt="A day together from the demo photo collection" loading="lazy">
+          <img src="assets/story-3-2.webp" alt="A celebration from the demo photo collection" loading="lazy">
+        </div>
+        <a class="button label album-upload" hidden>Share your photos ↗</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer wrap">
+    <p><span class="monogram">Bride &amp; Groom</span> · <time datetime="2027-06-18">June 18, 2027</time></p>
+    <a class="label" href="#top">Back to top ↑</a>
+  </footer>
+
+  <dialog class="cover" id="invitation-cover" aria-labelledby="cover-title">
+    <div class="cover-frame" tabindex="-1" autofocus>
+      <!-- Edit these names when the couple's details are ready. -->
+      <h2 id="cover-title">An invitation from <span>Bride &amp; Groom</span></h2>
+      <button class="cover-open label" type="button">Tap to open <span aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+
+
+
+</body>
+</html>
